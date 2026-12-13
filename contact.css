@@ -1,0 +1,636 @@
+/*==========================================
+            CONTACT SECTION
+==========================================*/
+.contact-hero{
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.65)),
+    url("contact-hero.png") center center/cover no-repeat;
+}
+
+.contact-section{
+    padding:100px 8%;
+    background:#FDFCF8;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+    margin-top:60px;
+}
+
+
+/*==========================================
+            CONTACT CARD
+==========================================*/
+
+.contact-card{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+
+    padding:40px 30px;
+
+    background:#fff;
+
+    border:1px solid #ECECEC;
+    border-radius:24px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+
+    transition:.35s;
+}
+
+.contact-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#D4AF37;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+}
+
+
+/*==========================================
+            ICON
+==========================================*/
+
+.contact-icon{
+
+    width:75px;
+    height:75px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    margin-bottom:25px;
+
+    border-radius:50%;
+
+    background:#EEF6F0;
+}
+
+.contact-icon i{
+
+    font-size:30px;
+
+    color:#0B3D2E;
+}
+
+
+/*==========================================
+            CONTENT
+==========================================*/
+
+.contact-card h3{
+
+    margin-bottom:15px;
+
+    color:#0B3D2E;
+
+    font-size:24px;
+
+    font-family:'Playfair Display',serif;
+}
+
+.contact-card p{
+
+    margin-bottom:20px;
+
+    color:#666;
+
+    font-size:16px;
+
+    line-height:28px;
+}
+
+.contact-card a{
+
+    color:#0B3D2E;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.contact-card a:hover{
+
+    color:#C8A94A;
+}
+
+.status{
+
+    display:inline-block;
+
+    padding:10px 18px;
+
+    background:#EEF6F0;
+
+    color:#0B3D2E;
+
+    border-radius:40px;
+
+    font-size:14px;
+
+    font-weight:600;
+}
+
+
+/*==========================================
+            RESPONSIVE
+==========================================*/
+
+@media(max-width:992px){
+
+    .contact-section{
+
+        padding:80px 6%;
+    }
+
+    .contact-grid{
+
+        gap:25px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .contact-section{
+
+        padding:70px 5%;
+    }
+
+    .contact-grid{
+
+        grid-template-columns:1fr;
+
+        margin-top:45px;
+    }
+
+    .contact-card{
+
+        padding:30px 25px;
+    }
+
+    .contact-icon{
+
+        width:65px;
+        height:65px;
+    }
+
+    .contact-icon i{
+
+        font-size:26px;
+    }
+
+    .contact-card h3{
+
+        font-size:22px;
+    }
+
+}
+.contact-card:hover .contact-icon{
+    transform:rotate(10deg) scale(1.08);
+    transition:.35s;
+}
+.contact-card{
+    transform-style: preserve-3d;
+    transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+    will-change: transform;
+}
+
+
+
+
+/*==========================================
+            DEALER SECTION
+==========================================*/
+
+.dealer-section{
+    padding:100px 8%;
+    background:#fff;
+}
+
+.dealer-container{
+    max-width:900px;
+    margin:60px auto 0;
+}
+
+
+/*==========================================
+            DEALER FORM
+==========================================*/
+
+.dealer-form{
+
+    background:#fff;
+
+    padding:50px;
+
+    border-radius:25px;
+
+    border:1px solid #e7e7e7;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.08);
+}
+
+
+/*==========================================
+            FORM GRID
+==========================================*/
+
+.form-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+    margin-bottom:25px;
+}
+
+
+/*==========================================
+            INPUT BOX
+==========================================*/
+
+.input-box{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-bottom:25px;
+}
+
+.input-box label{
+
+    margin-bottom:10px;
+
+    color:#0B3D2E;
+
+    font-size:15px;
+
+    font-weight:600;
+}
+
+
+/*==========================================
+            INPUT
+==========================================*/
+
+.input-box input,
+.input-box select,
+.input-box textarea{
+
+    width:100%;
+
+    padding:16px 20px;
+
+    border:1px solid #ddd;
+
+    border-radius:14px;
+
+    background:#fafafa;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.3s;
+}
+
+
+/*==========================================
+            FOCUS
+==========================================*/
+
+.input-box input:focus,
+.input-box select:focus,
+.input-box textarea:focus{
+
+    border-color:#C8A94A;
+
+    background:#fff;
+
+    box-shadow:0 0 0 4px rgba(200,169,74,.15);
+}
+
+
+/*==========================================
+            TEXTAREA
+==========================================*/
+
+.input-box textarea{
+
+    resize:vertical;
+
+    min-height:140px;
+}
+
+
+/*==========================================
+            SELECT
+==========================================*/
+
+.input-box select{
+
+    cursor:pointer;
+}
+
+
+/*==========================================
+            BUTTON
+==========================================*/
+
+.dealer-btn{
+
+    width:100%;
+
+    padding:18px;
+
+    margin-top:10px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#0B3D2E;
+
+    color:#fff;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+}
+
+.dealer-btn:hover{
+
+    background:#C8A94A;
+
+    transform:translateY(-3px);
+}
+
+
+/*==========================================
+            PLACEHOLDER
+==========================================*/
+
+::placeholder{
+
+    color:#999;
+}
+
+
+/*==========================================
+            RESPONSIVE
+==========================================*/
+
+@media(max-width:992px){
+
+    .dealer-section{
+
+        padding:80px 6%;
+    }
+
+    .dealer-form{
+
+        padding:40px;
+    }
+
+}
+
+
+@media(max-width:768px){
+
+    .dealer-section{
+
+        padding:70px 5%;
+    }
+
+    .dealer-form{
+
+        padding:30px 22px;
+    }
+
+    .form-grid{
+
+        grid-template-columns:1fr;
+    }
+
+}
+
+
+.dealer-form{
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.dealer-form::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:linear-gradient(90deg,#0B3D2E,#C8A94A,#0B3D2E);
+}
+
+.input-box input:hover,
+.input-box select:hover,
+.input-box textarea:hover{
+
+    border-color:#C8A94A;
+}
+
+
+/*==========================================
+        SUCCESS MESSAGE
+==========================================*/
+
+.dealer-success{
+
+    display:none;
+
+    margin-top:25px;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    background:#eaf8ee;
+
+    color:#1d7a34;
+
+    text-align:center;
+
+    font-weight:600;
+
+    border:1px solid #9fd5aa;
+
+}
+
+.dealer-success i{
+
+    margin-right:8px;
+
+    color:#1d7a34;
+
+}
+
+/*==========================================
+            LOCATION SECTION
+==========================================*/
+
+.location-section{
+    padding:100px 8%;
+    background:#ffffff;
+}
+
+
+/*==========================================
+            MAP
+==========================================*/
+
+.map-box{
+
+    margin-top:60px;
+
+    overflow:hidden;
+
+    border-radius:24px;
+
+    border:1px solid #ececec;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+.map-box iframe{
+
+    width:100%;
+
+    height:520px;
+
+    border:none;
+
+}
+
+
+/*==========================================
+            BUTTON
+==========================================*/
+
+.map-btn{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:35px;
+
+}
+
+.location-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:16px 32px;
+
+    background:#0B3D2E;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.location-btn:hover{
+
+    background:#C8A94A;
+
+    transform:translateY(-3px);
+
+}
+
+
+/*==========================================
+            RESPONSIVE
+==========================================*/
+
+@media(max-width:992px){
+
+    .location-section{
+
+        padding:80px 6%;
+
+    }
+
+    .map-box{
+
+        margin-top:50px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .location-section{
+
+        padding:70px 5%;
+
+    }
+
+    .map-box iframe{
+
+        height:350px;
+
+    }
+
+    .location-btn{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+}

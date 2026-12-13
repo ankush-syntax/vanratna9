@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>VANRATNA 9™ Contact</title>
+     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="contact.css">
+     <link rel="stylesheet" href="product.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </head>
+    <body>
+        <div id="loader"><div class="tea-loader"></div><h2>VANRATNA <span>9™</span></h2></div>
+        <div id="progressBar"></div>
+        <div id="cursor"></div>
+        <div class="leaf leaf1">🍃</div>
+        <div class="leaf leaf2">🍃</div>
+        <div class="leaf leaf3">🍃</div>
+        <button id="topBtn">↑</button>
+   
+        <!-- ================= NAVBAR ================= -->
+       <header>
+            <nav class="navbar">
+              <div class="logo"> <a href="index.html" class="logo">VANRATNA <span>9™</span></a></div>
+              <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="product.html" class="active">Products</a></li>
+                    <li><a href="contact.html#dealer-form">Become a dealer</a></li>
+                    <li><a href="question.html">FAQs</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    
+                </ul>
+              <a href="#dealer-form" class="btn">Order Now</a>
+              <div class="menu-btn">☰</div>
+           </nav>
+        </header>
+        
+        <!--===============  HERO SECTION ================-->
+        <section id="home" class="hero contact-hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <span class="hero-tag">PARTNERSHIP • WHOLESALE • DEALERSHIP</span>
+                <h1 class="hero-title">Grow Your Business with <span>VANRATNA 9™</span></h1>
+                <p class="hero-text">
+                    Join the VANRATNA 9™ family as an authorized dealer or wholesale partner.
+                    Expand your business with premium tea products, trusted quality, and
+                    dedicated support. We're committed to building long-term partnerships across India.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#dealer-form" class="cta-btn primary"> Become a Dealer</a>
+                    <a href="#contact" class="cta-btn secondary"> Contact Us</a>
+                </div>
+            </div>
+        </section>
+
+        <!--=============== DEALER FORM ================-->
+        <section class="dealer-section" id="dealer-form">   
+            <div class="section-title">
+                <span>BECOME A PARTNER</span>
+                <h2>Apply for Dealership</h2>
+                <p>
+                    Interested in becoming an authorized VANRATNA 9™ dealer or wholesale
+                    partner? Fill out the form below and our team will contact you soon.
+                </p>
+            </div>
+            <div class="dealer-container">
+                <form action="https://formspree.io/f/xanjveee" method="POST" class="dealer-form">
+                    <!-- Hidden Field -->
+                    <input type="hidden" name="Form Type" value="VANRATNA 9 Dealership Application">
+                    <div class="form-grid">
+                        <div class="input-box"><label>Full Name</label>
+                            <input type="text" name="Full Name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="input-box"><label>Business Name</label>
+                            <input type="text" name="Business Name"  placeholder="Enter your business name"  required>
+                        </div>
+                        <div class="input-box"><label>Mobile Number</label>
+                            <input type="tel" name="Mobile Number" placeholder="+91 XXXXX XXXXX" required>
+                        </div>
+                        <div class="input-box"><label>Email Address</label>
+                            <input type="email" name="Email" placeholder="example@email.com" required>
+                        </div>
+                        <div class="input-box"><label>State</label>
+                            <select id="state" name="State"  required>
+                                <option value="">Select State</option>
+                                <option value="Andhra Pradesh">Andhra Pradesh</option>
+                                <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                                <option value="Assam">Assam</option>
+                                <option value="Bihar">Bihar</option>
+                                <option value="Chhattisgarh">Chhattisgarh</option>
+                                <option value="Goa">Goa</option>
+                                <option value="Gujarat">Gujarat</option>
+                                <option value="Haryana">Haryana</option>
+                                <option value="Himachal Pradesh">Himachal Pradesh</option>
+                                <option value="Jharkhand">Jharkhand</option>
+                                <option value="Karnataka">Karnataka</option>
+                                <option value="Kerala">Kerala</option>
+                                <option value="Madhya Pradesh">Madhya Pradesh</option>
+                                <option value="Maharashtra">Maharashtra</option>
+                                <option value="Manipur">Manipur</option>
+                                <option value="Meghalaya">Meghalaya</option>
+                                <option value="Mizoram">Mizoram</option>
+                                <option value="Nagaland">Nagaland</option>
+                                <option value="Odisha">Odisha</option>
+                                <option value="Punjab">Punjab</option>
+                                <option value="Rajasthan">Rajasthan</option>
+                                <option value="Sikkim">Sikkim</option>
+                                <option value="Tamil Nadu">Tamil Nadu</option>
+                                <option value="Telangana">Telangana</option>
+                                <option value="Tripura">Tripura</option>
+                                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                                <option value="Uttarakhand">Uttarakhand</option>
+                                <option value="West Bengal">West Bengal</option>
+                                <option value="Delhi">Delhi</option>
+                                <option value="Chandigarh">Chandigarh</option>
+                                <option value="Jammu & Kashmir">Jammu & Kashmir</option>
+                                <option value="Ladakh">Ladakh</option>
+                                <option value="Puducherry">Puducherry</option>
+                                <option value="International">International</option>
+                            </select>
+                        </div>
+                        <div class="input-box"><label>City</label>
+                            <select id="city" name="City" required>
+                                <option value="">Select City</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="input-box"> <label>Business Type</label>
+                        <select name="Business Type" required>
+                            <option value="">Select Business Type</option>
+                            <option>Retailer</option>
+                            <option>Wholesaler</option>
+                            <option>Distributor</option>
+                            <option>Super Stockist</option>
+                            <option>Cafe / Hotel</option>
+                            <option>Tea Stall</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="input-box">  <label>Business Address</label>
+                        <textarea  name="Business Address" rows="4" placeholder="Enter your complete business address" required></textarea>
+                    </div>
+                    <div class="input-box"> <label>Business Details</label>                
+                        <textarea name="Business Details" rows="6" placeholder="Tell us about your business, experience and expected order quantity..." required></textarea>
+                    </div>
+                    <button type="submit" class="dealer-btn"> <i class="fa-solid fa-paper-plane"></i> Apply for Dealership </button>
+                </form>
+                <p class="dealer-success" id="dealer-success">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Thank you! Your dealership application has been submitted successfully.
+                </p>
+            </div>
+        </section>
+
+        <!--=============== CONTACT ================-->
+        <section class="contact-section" id="contact">
+            <div class="section-title">
+                <span>GET IN TOUCH</span>
+                <h2>Let's Start a Conversation</h2>
+                <p>
+                    Whether you're looking for dealership opportunities, wholesale
+                    enquiries, or product information, our team is always ready to assist you.
+                </p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <h3>Visit Our Office</h3>
+                    <p> Amroli, Surat,<br> Gujarat, India </p>
+                    <a href="https://maps.google.com/?q=Amroli,Surat,Gujarat,India" target="_blank"> View on Google Maps </a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">  <i class="fa-solid fa-phone"></i> </div>
+                    <h3>Call Us</h3>
+                    <p> Have questions?<br> Speak directly with our team.</p>
+                    <a href="tel:+919016183474"> +91 9016183474 </a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="fa-solid fa-envelope"></i> </div>
+                    <h3>Email Us</h3>
+                    <p> Send your enquiries anytime.<br> We'll respond as soon as possible. </p>
+                    <a href="mailto:vanratnatea@gmail.com"> vanratnatea@gmail.com</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"> <i class="fa-solid fa-clock"></i></div>
+                    <h3>Working Hours</h3>
+                    <p> Monday – Saturday<br> 9:00 AM – 7:00 PM</p>
+                    <span class="status">   Available for Business Enquiries </span>
+                </div>
+            </div>
+        </section>
+
+        <!--=============== LOCATION SECTION ================-->
+        <section class="location-section" id="location">
+            <div class="section-title">
+                <span>VISIT US</span>
+                <h2>Find Us on the Map</h2>
+                <p> Visit our office or get directions using Google Maps. </p>
+            </div>
+            <div class="map-box">
+                <iframe src="https://www.google.com/maps?q=Amroli,Surat,Gujarat&output=embed"
+                    width="100%" height="500" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+                </iframe>
+            </div>
+            <div class="map-btn">
+                <a href="https://maps.google.com/?q=Amroli,Surat,Gujarat,India" target="_blank" class="location-btn">
+                    <i class="fa-solid fa-location-arrow"></i>
+                    Get Directions
+                </a>
+            </div>
+        </section>
+
+        <!-- ================= FOOTER ================= -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <h2>VANRATNA <span>9™</span></h2>
+                    <p>Premium tea crafted with freshness, purity and rich aroma.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="product.html" class="active">Products</a>
+                    <a href="contact.html#dealer-form">Become a dealer</a>
+                    <a href="question.html">FAQs</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+                <div class="footer-products">
+                    <h3>Products</h3>
+                    <a href="product.html#product-details">VANRATNA 9 Gold</a>
+                    <a href="product.html#product-details">VANRATNA 9 Dust Tea</a>
+                    <a href="product.html#product-details">VANRATNA 9 Special Blend</a>
+                    <a href="product.html#product-details">VANRATNA 9 Premium CTC Tea</a>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <a href="https://www.instagram.com/vanratna9/?utm_source=ig_web_button_share_sheet" target="_blank">Instagram</a>
+                    <a href="https://wa.me/919016183474" target="_blank">WhatsApp</a>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 VANRATNA 9™. All Rights Reserved.</div>
+        </footer>
+
+
+
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+        <script src="script.js"></script>
+        <script src="contact.js"></script>
+        <script src="product.js"></script>
+    </body>
+</html>
